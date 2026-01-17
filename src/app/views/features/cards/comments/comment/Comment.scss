@@ -1,0 +1,21 @@
+@use "../../../../../../styles/variables" as vars;
+
+.comment__header {
+	font-size: clamp(1.4rem, 2vw, 1.8rem);
+	display: flex;
+	align-items: center;
+	gap: vars.$gap;
+	margin-bottom: vars.$padding;
+	.comment__date {
+		font-size: clamp(1rem, 1.5vw, 1.4rem);
+		opacity: 0.7;
+	}
+}
+.comment__body {
+	font-size: clamp(1.2rem, 1.7vw, 1.6rem);
+	.comment__actions {
+		display: flex;
+		gap: vars.$gap;
+		margin-bottom: vars.$padding;
+	}
+}

@@ -1,0 +1,20 @@
+@use "../../../../../../styles/variables" as vars;
+
+.card-popup__comments {
+			.comments__new-comment {
+				border-bottom: 1px solid vars.$secondary-bg;
+				padding-bottom: vars.$padding;
+				margin-bottom: vars.$padding;
+				.comments__input {
+					width: 100%;
+				}
+			}
+			.comments__list {
+				display: flex;
+				flex-direction: column;
+				gap: vars.$gap;
+				.comment__input {
+					width: 100%;
+				}
+			}
+		}

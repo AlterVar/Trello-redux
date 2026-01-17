@@ -1,0 +1,8 @@
+@use "../../../../../styles/variables" as vars;
+
+.main__columns {
+  display: flex;
+  // min-height: 100vh;
+  overflow-x: auto;
+  gap: calc(vars.$gap * 2);
+}

@@ -1,0 +1,51 @@
+@use "variables" as vars;
+@import url("./_popup.scss");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+	background-color: vars.$primary-bg;
+  color: vars.$primary-text;
+	scrollbar-gutter: stable;
+  font-size: 62.5%;
+}
+body:has(.popup:open) {
+	overflow: hidden;
+}
+li {
+  list-style: none;
+}
+.input {
+	border: 1px solid vars.$primary-bg;
+	padding: vars.$padding;
+	outline-color: vars.$primary-bg;
+
+	&:disabled {
+		border: none;
+		background-color: transparent;
+		color: vars.$primary-text;
+		resize: vertical;
+		opacity: 1;
+		cursor: default;
+	}
+}
+.container {
+  padding: 1.5vw;
+	max-width: 1440px;
+	margin: 0 auto;
+}
+.btn {
+	border: none;
+	outline-color: vars.$primary-bg;
+	padding: vars.$padding;
+	cursor: pointer;
+
+	&.btn_underline {
+		background-color: transparent;
+		text-decoration: underline;
+		padding: 0;
+	}
+}

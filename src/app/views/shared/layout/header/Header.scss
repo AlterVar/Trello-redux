@@ -1,0 +1,32 @@
+@use "../../../../../styles/variables" as vars;
+
+.header {
+  background-color: vars.$secondary-bg;
+  font-size: clamp(1.4rem, 2vw, 2.5rem);
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .header__actions {
+      display: flex;
+      align-items: center;
+      gap: vars.$gap;
+
+      .actions__image {
+        display: flex;
+      }
+      .actions__btns {
+        display: flex;
+        flex-direction: column;
+        gap: calc(vars.$gap / 2);
+
+        .actions__btn {
+          padding: calc(vars.$padding / 2);
+          text-decoration: underline;
+          background-color: transparent;
+        }
+      }
+    }
+  }
+}

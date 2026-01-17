@@ -1,0 +1,21 @@
+@use "variables";
+
+.popup:open {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+
+  &::backdrop {
+    background-color: variables.$backdrop;
+  }
+
+  .popup__header {
+    font-size: clamp(1.6rem, 2vw, 2rem);
+  }
+}

@@ -1,0 +1,83 @@
+@use "../../../../../styles/variables" as vars;
+
+.card-popup {
+	min-width: 300px;
+	width: 600px;
+	.card-popup__header {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+
+		.card-popup__title {
+			font-size: clamp(1.6rem, 2vw, 2rem);
+			width: 70%;
+		}
+		.tag {
+      font-size: clamp(1.4rem, 1.8vw, 1.8rem);
+      border-radius: vars.$gap;
+      padding: vars.$padding;
+			margin-right: vars.$gap;
+    }
+		.card-popup__actions {
+			display: flex;
+			gap: vars.$gap;
+		}
+	}
+	.card-popup__main {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		gap: vars.$gap;
+		font-size: clamp(1.4rem, 2vw, 1.8rem);
+
+		.settings__title, .description__header, .comments__title {
+			margin-bottom: vars.$gap;
+		}
+		.card-popup__info {
+			display: flex;
+			gap: vars.$gap;
+			font-size: clamp(1rem, 1.5vw, 1.4rem);
+			opacity: 0.7;
+		}
+		.card-popup__settings {
+			.settings__actions {
+				display: flex;
+				justify-content: start;
+				align-items: center;
+				gap: calc(vars.$gap * 2);
+			}
+		}
+		.card-popup__description {
+			.description__header {
+				display: flex;
+				align-items: center;
+				gap: vars.$gap;
+			}
+			.description__input {
+				width: 100%;
+			}
+		}
+		.card-popup__comments {
+			.comments__new-comment {
+				border-bottom: 1px solid vars.$secondary-bg;
+				padding-bottom: vars.$padding;
+				margin-bottom: vars.$padding;
+				.comments__input {
+					width: 100%;
+				}
+			}
+			.comments__list {
+				display: flex;
+				flex-direction: column;
+				gap: vars.$gap;
+				.comment__input {
+					width: 100%;
+				}
+			}
+		}
+		.card-popup__controls {
+			display: flex;
+			gap: vars.$gap;
+		}
+	}
+}

@@ -1,0 +1,86 @@
+@use "../../../../../styles/variables" as vars;
+
+.column {
+  position: relative;
+  padding: vars.$padding;
+  flex-basis: 300px;
+  flex-grow: 1;
+  flex-shrink: 0;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: vars.$gap;
+  background-color: vars.$secondary-bg;
+
+  .column__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+		.column__title {
+			font-size: clamp(1.4rem, 2.1vw, 2rem);
+			font-weight: 500;
+		}
+    .column__btn {
+      display: flex;
+      background-color: transparent;
+      padding: 0;
+    }
+    .column__settings {
+      position: absolute;
+      width: 50%;
+      top: 45px;
+      right: 15px;
+      box-shadow: 0 0 5px 2px vars.$backdrop;
+
+      .settings__btn {
+        width: 100%;
+      }
+    }
+  }
+  .column__cards-list {
+    display: flex;
+    flex-direction: column;
+    gap: vars.$gap;
+  }
+  .column__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .actions__btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: vars.$gap;
+    }
+    .actions__image {
+      display: flex;
+    }
+  }
+  .column__create-card {
+    display: flex;
+    flex-direction: column;
+    gap: vars.$gap;
+
+		.create-card__input {
+			width: 100%;
+			margin-bottom: vars.$gap;
+		}
+    .create-card__btns {
+      display: flex;
+      align-items: center;
+      gap: vars.$gap;
+
+      .create-card__btn {
+        display: flex;
+        box-shadow: 0 0 2px 0 vars.$backdrop;
+        &:last-child {
+          margin-left: auto;
+          background-color: transparent;
+          box-shadow: none;
+        }
+      }
+    }
+  }
+}

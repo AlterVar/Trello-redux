@@ -1,0 +1,31 @@
+@use "../../../../../styles/variables" as vars;
+
+.card {
+  background-color: vars.$tertiary-bg;
+  padding: vars.$padding;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: vars.$gap;
+
+  .card__header {
+    font-size: clamp(1.6rem, 1.7vw, 2rem);
+  }
+  .card__description {
+    font-size: clamp(1.2rem, 1.2vw, 1.5rem);
+    max-height: 100px;
+    overflow-y: clip;
+  }
+  .card__info {
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .card__comments {
+      display: flex;
+      gap: calc(vars.$gap / 2);
+      align-items: center;
+    }
+  }
+}
